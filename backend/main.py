@@ -16,6 +16,8 @@ from routes.auth import router as auth_router
 from services.auth_service import GOOGLE_CLIENT_ID, log_google_client_id_on_startup
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Verify Supabase PostgreSQL connection on startup."""
